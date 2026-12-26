@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="az" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aparat Təminatı (Hardware) — DİM İnformatika Hazırlıq Platforması</title>
+  <meta name="description" content="11-ci sinif abituriyentləri üçün DİM proqramına uyğun Aparat Təminatı (Hardware): kompüterin növləri, sistem bloku, yaddaş, periferiya qurğuları və sınaq testləri." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#esas-sehife" class="brand" aria-label="Ana səhifəyə keçid">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="4" width="16" height="16" rx="2" />
+            <rect x="9" y="9" width="6" height="6" />
+            <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">Aparat Təminatı</span>
+          <span class="brand-sub">DİM İnformatika • 11-ci sinif</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Əsas naviqasiya">
+        <a href="#esas-sehife" class="nav-link active" data-section="esas-sehife">Əsas Səhifə</a>
+        <a href="#tesnifat" class="nav-link" data-section="tesnifat">Kompüterlərin Təsnifatı</a>
+        <a href="#sistem-bloku" class="nav-link" data-section="sistem-bloku">Sistem Bloku</a>
+        <a href="#periferiya" class="nav-link" data-section="periferiya">Periferiya</a>
+        <a href="#sinaq-testleri" class="nav-link" data-section="sinaq-testleri">DİM Testləri</a>
+        <a href="#axtaris-qaydalar" class="nav-link" data-section="axtaris-qaydalar">Qızıl Qaydalar</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Mövzu rejimini dəyiş" title="Gündüz / Gecə rejimi">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5" />
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+
+        <button id="mobileMenuBtn" class="icon-btn mobile-only" type="button" aria-label="Menyunu aç" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Reading Progress Bar -->
+    <div class="scroll-progress-track" aria-hidden="true">
+      <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <!-- 1. ƏSAS SƏHİFƏ (ANA SƏHİFƏ & İCMAL) -->
+    <section id="esas-sehife" class="section hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="badge-pill">
+              <span class="dot"></span>
+              Azərbaycan Respublikası Elm və Təhsil Nazirliyi &amp; DİM standartına uyğun
+            </div>
+            <h1>Aparat Təminatı <span class="gradient-text">(Hardware)</span></h1>
+            <p class="hero-subtitle">
+              Kompüterin növləri, sistem bloku, yaddaş iyerarxiyası, periferiya qurğularının təsnifatı və iş prinsipləri üzrə abituriyentlər üçün interaktiv hazırlıq platforması.
+            </p>
+
+            <div class="hero-cta-row">
+              <a href="#sistem-bloku" class="btn btn-primary">Mövzulara Başla</a>
+              <a href="#sinaq-testleri" class="btn btn-outline">DİM Sınaq Testi İşlə</a>
+            </div>
+
+            <div class="stats-grid">
+              <div class="stat-card">
+                <span class="stat-value">4</span>
+                <span class="stat-label">Əsas tədris modulu</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-value">18</span>
+                <span class="stat-label">DİM tipli test tapşırığı</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-value">3</span>
+                <span class="stat-label">İnteraktiv SVG sxem</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-value">35+</span>
+                <span class="stat-label">İzahlı termin və qayda</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-roadmap-card card">
+            <div class="card-header">
+              <div>
+                <span class="eyebrow">İnteraktiv Sxem • Neyman Arxitekturası</span>
+                <h2>Con fon Neyman Arxitekturası</h2>
+              </div>
+              <span class="tag tag-info">Əsas Prinsip</span>
+            </div>
+            <p class="muted-text">
+              Müasir kompüterlərin əksəriyyəti 1945-ci ildə Con fon Neyman tərəfindən irəli sürülən prinsiplər əsasında qurulmuşdur. Blokların üzərinə klikləyərək vəzifəsini öyrənin:
+            </p>
+
+            <!-- Interactive Von Neumann Diagram Container -->
+            <div id="vonNeumannDiagramContainer" class="svg-diagram-box"></div>
+
+            <div id="vonNeumannInspector" class="inspector-panel">
+              <div class="inspector-title">Blok seçin</div>
+              <p class="inspector-desc">Yuxarıdakı sxemdə istənilən qurğunun (ALU, CU, Daxili yaddaş, Xarici yaddaş, Daxiletmə, Xaricetmə) üzərinə klikləyin.</p>
+            </div>
+
+            <div class="principles-strip">
+              <div class="principle-item"><strong>1.</strong> İkilik say sistemi ilə kodlaşdırma</div>
+              <div class="principle-item"><strong>2.</strong> Proqramla idarəetmə prinsipi</div>
+              <div class="principle-item"><strong>3.</strong> Yaddaşın bircinsliliyi və ünvanlılığı</div>
+              <div class="principle-item"><strong>4.</strong> Ardıcıl işləmə (şərti keçid istisna olmaqla)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. KOMPÜTERLƏRİN TƏSNİFATI -->
+    <section id="tesnifat" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Modul 1</span>
+          <h2>Kompüterlərin Təsnifatı (Növləri)</h2>
+          <p class="section-desc">
+            DİM imtahanında kompüterlər 4 əsas əlamətə görə təsnif edilir. Aşağıdakı kateqoriyalar arasında keçid edərək hər bir növün fərqləndirici xüsusiyyətlərini öyrənin.
+          </p>
+        </div>
+
+        <div class="pill-tabs" id="classificationTabs" role="tablist" aria-label="Kompüter təsnifatı kateqoriyaları">
+          <button class="pill-tab active" data-cat="size" role="tab" aria-selected="true">Qabarit və Məhsuldarlığa görə</button>
+          <button class="pill-tab" data-cat="pc" role="tab" aria-selected="false">Fərdi Kompüterlərin (PC) Növləri</button>
+          <button class="pill-tab" data-cat="principle" role="tab" aria-selected="false">İş Prinsipinə görə</button>
+          <button class="pill-tab" data-cat="purpose" role="tab" aria-selected="false">Təyinatına görə</button>
+        </div>
+
+        <div id="classificationGrid" class="cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- 3. SİSTEM BLOKU VƏ DAXİLİ QURĞULAR -->
+    <section id="sistem-bloku" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Modul 2</span>
+          <h2>Sistem Bloku və Daxili Qurğular</h2>
+          <p class="section-desc">
+            Kompüterin əsas hesablama və idarəetmə qovşaqları sistem blokunun daxilində yerləşir. İnteraktiv ana plata xəritəsini araşdırın və bölmələri açaraq ətraflı məlumat alın.
+          </p>
+        </div>
+
+        <!-- Interactive Motherboard Map -->
+        <div class="card motherboard-showcase">
+          <div class="card-header">
+            <div>
+              <span class="eyebrow">İnteraktiv Qurğu Xəritəsi</span>
+              <h3>Ana Plata (Motherboard) və Sistem Bloku Arxitekturası</h3>
+            </div>
+            <span class="tag tag-accent">Kliklə və Öyrən</span>
+          </div>
+          <div class="motherboard-layout">
+            <div id="motherboardDiagramContainer" class="svg-diagram-box"></div>
+            <div id="motherboardInspector" class="motherboard-info-box">
+              <div class="inspector-badge">Komponent Məlumatı</div>
+              <h4 id="mbPartTitle">Ana Plata (Sistem lövhəsi)</h4>
+              <p id="mbPartDesc">Bütün daxili qurğuları bir-biri ilə əlaqələndirən əsas çap dövrə lövhəsidir. Sol tərəfdəki sxemdə CPU, RAM, Çipset, PCIe və ya Portların üzərinə klikləyin.</p>
+              <ul id="mbPartFacts" class="fact-list"></ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Expandable Accordions for Internal Hardware -->
+        <div class="accordion-list" id="internalHardwareAccordions"></div>
+
+        <!-- Memory Hierarchy Pyramid & Interactive Comparison Table -->
+        <div class="memory-section card">
+          <div class="card-header">
+            <div>
+              <span class="eyebrow">İmtahanda Ən Çox Düşən Mövzu</span>
+              <h3>Yaddaş Qurğularının İyerarxiyası və Müqayisəsi</h3>
+            </div>
+            <span class="tag tag-warning">DİM Prioriteti</span>
+          </div>
+
+          <div class="memory-layout">
+            <div class="memory-pyramid-wrap">
+              <h4>Yaddaş İyerarxiyası Piramidası</h4>
+              <p class="muted-text small">Yuxarı qalxdıqca sürət və 1 baytın qiyməti artır, həcm azalır. Üzərinə klikləyin:</p>
+              <div id="memoryPyramidContainer" class="svg-diagram-box"></div>
+              <div id="memoryPyramidInfo" class="inspector-panel compact">
+                <strong>İyerarxiya Qaydası:</strong> Registr → Keş (L1/L2/L3) → RAM → ROM/CMOS → SSD → HDD → Optik disklər.
+              </div>
+            </div>
+
+            <div class="memory-table-wrap">
+              <div class="table-controls">
+                <h4>Daxili və Xarici Yaddaşın Müqayisə Cədvəli</h4>
+                <div class="mini-filter-group" id="memoryFilterBtns">
+                  <button class="mini-btn active" data-mem="all">Hamısı</button>
+                  <button class="mini-btn" data-mem="internal">Daxili (Əsas)</button>
+                  <button class="mini-btn" data-mem="external">Xarici</button>
+                  <button class="mini-btn" data-mem="volatile">Enerjidən asılı</button>
+                  <button class="mini-btn" data-mem="nonvolatile">Enerjidən asılı olmayan</button>
+                </div>
+              </div>
+              <div class="table-responsive">
+                <table class="data-table" id="memoryTable">
+                  <thead>
+                    <tr>
+                      <th>Yaddaş Növü</th>
+                      <th>Tipi</th>
+                      <th>Enerjidən asılılıq</th>
+                      <th>Sürət</th>
+                      <th>Həcm</th>
+                      <th>Əsas təyinatı</th>
+                    </tr>
+                  </thead>
+                  <tbody id="memoryTableBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PERİFERİYA QURĞULARI -->
+    <section id="periferiya" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Modul 3</span>
+          <h2>Periferiya Qurğuları (Daxiletmə və Xaricetmə)</h2>
+          <p class="section-desc">
+            İstifadəçi ilə kompüter arasında əlaqə yaradan xarici qurğular. DİM imtahanında qurğunun hansı qrupa aid olduğunu və əsas xarakteristikalarını bilmək mütləqdir.
+          </p>
+        </div>
+
+        <div class="peripheral-toolbar">
+          <div class="pill-tabs" id="peripheralTabs" role="tablist">
+            <button class="pill-tab active" data-ptype="all">Hamısı (<span id="countAll">0</span>)</button>
+            <button class="pill-tab" data-ptype="input">Daxiletmə — Input (<span id="countInput">0</span>)</button>
+            <button class="pill-tab" data-ptype="output">Xaricetmə — Output (<span id="countOutput">0</span>)</button>
+            <button class="pill-tab" data-ptype="io">Həm daxiletmə, həm xaricetmə — I/O (<span id="countIO">0</span>)</button>
+          </div>
+        </div>
+
+        <div id="peripheralGrid" class="cards-grid peripheral-grid"></div>
+      </div>
+    </section>
+
+    <!-- 5. DİM SINAQ TESTLƏRİ -->
+    <section id="sinaq-testleri" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Modul 4 • İmtahan Simulyatoru</span>
+          <h2>DİM Tipli Sınaq Testləri</h2>
+          <p class="section-desc">
+            Biliklərinizi yoxlayın! Qapalı (seçimli) və uyğunluq (DİM 2-ci hissə tipli) sualları cavablandırın. Hər sual üçün ətraflı izah təqdim olunur.
+          </p>
+        </div>
+
+        <div class="quiz-shell card">
+          <div class="quiz-topbar">
+            <div class="quiz-progress-info">
+              <span id="quizAnsweredCount">Cavablandırılıb: 0 / 18</span>
+              <div class="quiz-progress-bar-bg">
+                <div id="quizProgressFill" class="quiz-progress-bar-fill"></div>
+              </div>
+            </div>
+            <div class="quiz-actions-top">
+              <button id="submitQuizBtn" class="btn btn-primary" type="button">Nəticəni Yoxla</button>
+              <button id="resetQuizBtn" class="btn btn-outline" type="button">Yenidən başla</button>
+            </div>
+          </div>
+
+          <div id="quizScoreBanner" class="quiz-score-banner hidden" aria-live="polite"></div>
+
+          <div id="quizContainer" class="quiz-list"></div>
+
+          <div class="quiz-bottom-actions">
+            <button id="submitQuizBtnBottom" class="btn btn-primary" type="button">Nəticəni Yoxla</button>
+            <button id="resetQuizBtnBottom" class="btn btn-outline" type="button">Yenidən başla</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SÜRƏTLİ AXTARIŞ VƏ QIZIL QAYDALAR -->
+    <section id="axtaris-qaydalar" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Modul 5 • Təkrar və Yaddaş Xəritəsi</span>
+          <h2>Sürətli Axtarış və İmtahan üçün Qızıl Qaydalar</h2>
+          <p class="section-desc">
+            İstənilən aparat termini üzrə ani axtarış edin və DİM imtahanında abituriyentlərin ən çox qarışdırdığı məqamları nəzərdən keçirin.
+          </p>
+        </div>
+
+        <div class="cheatsheet-grid">
+          <!-- Glossary Search -->
+          <div class="card glossary-card">
+            <div class="card-header">
+              <h3>Terminlər Lüğəti (Sürətli Axtarış)</h3>
+              <span class="tag tag-info" id="glossaryCountTag">0 termin</span>
+            </div>
+            <div class="search-input-wrap">
+              <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+              <input type="search" id="glossarySearchInput" class="search-input" placeholder="Məsələn: RAM, Plotter, Çipset, SSD, BIOS, DPI..." aria-label="Aparat terminlərini axtar" />
+            </div>
+            <div id="glossaryResults" class="glossary-list"></div>
+          </div>
+
+          <!-- Golden Rules -->
+          <div class="card golden-rules-card">
+            <div class="card-header">
+              <h3>İmtahan üçün Qızıl Qaydalar (DİM Tələləri)</h3>
+              <span class="tag tag-warning">Diqqət!</span>
+            </div>
+            <div id="goldenRulesList" class="golden-rules-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Aparat Təminatı (Hardware) — İnteraktiv Tədris Platforması</strong>
+        <p class="muted-text small">11-ci sinif abituriyentləri üçün Azərbaycan Respublikası Elm və Təhsil Nazirliyi və DİM proqramı əsasında hazırlanmışdır.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#esas-sehife">Yuxarı qayıt ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global Tooltip Element -->
+  <div id="globalTooltip" class="tooltip-popover hidden" role="tooltip"></div>
+
+  <script src="data/curriculum.js"></script>
+  <script src="components/diagrams.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
